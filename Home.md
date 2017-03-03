@@ -1,1 +1,2 @@
-Welcome to the sensor-logging wiki!
+Pages in the sensor-logging wiki:
+* [Getting Started](https://github.com/UTDMotorsportsDA/sensor-logging/wiki/Getting-Started) - Detailed instructions on setting up a work environment to contribute to the project
