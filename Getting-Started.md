@@ -87,7 +87,7 @@ Next, go to File -> Other Settings -> Default Project Structure so we can tell I
 
 Click "New" and choose JDK
 
-![img](https://github.com/UTDMotorsportsDA/sensor-logging/blob/master/images/idea_jdk_select.png)
+![img](https://github.com/UTDMotorsportsDA/sensor-logging/blob/master/images/idea_jdk_select.PNG)
 
 Select the ```jdk1.8x_xxx``` (**NOT** jre) folder, mine installed to ```C:\Program Files\Java\jdk1.8.0_121```. Click "OK". Click "OK" again and you should be back on the project screen. One more step, then you'll be ready to compile, run, commit, and push code to the GitHub repository!
 
